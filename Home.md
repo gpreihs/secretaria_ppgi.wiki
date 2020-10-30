@@ -21,3 +21,7 @@ Descrição | Feature | Steps
 --- | --- | ---
 Como um administrador, para que eu possa credenciar os professores, eu gostaria de definir o prazo de credenciamento dos professores | credenciamento_periodo.feature | credenciamento_periodo_steps.rb
 
+Descrição | Feature | Steps 
+--- | --- | ---
+Como um administrador, para que eu possa credenciar os professores, eu gostaria de disponibilizar os requisitos necessários para o credenciamento | requisitos_necessarios.feature | requisitos_necessarios.rb
+
