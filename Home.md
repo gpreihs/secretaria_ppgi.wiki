@@ -2,7 +2,7 @@
 
 ## Integrantes Grupo 2
 Nome | Matrícula | Função
---- | ---
+--- | --- | ---
 Aécio Fernandes Galiza Magalhães	| 150115121 | Scrum Master
 Gabriel Preihs Benvindo de Oliveira	| 170103595 | Developer
 Gabriel Rocha Fontenele | 150126760 | Product Owner
