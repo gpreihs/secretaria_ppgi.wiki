@@ -21,10 +21,10 @@ Re-credenciar professor previamente credenciado, caso possível | 1
 
 Descrição | Feature | Steps | Responsável
 --- | --- | --- | ---
-Como um administrador, para que eu possa credenciar os professores, eu gostaria de definir o prazo de credenciamento dos professores | credenciamento_periodo.feature | credenciamento_periodo_steps.rb | Aécio Fernandes
-Como um administrador, para que eu possa credenciar os professores, eu gostaria de disponibilizar os requisitos necessários para o credenciamento | requisitos_necessarios.feature | requisitos_necessarios_steps.rb | Gabriel Preihs
-Como um professor, para que eu possa me credenciar, eu gostaria de abrir uma solicitação de credenciamento | abrir_solicitacao_credenciamento.feature | abrir_solicitacao_credenciamento.rb | Lucas Miranda
-Como um administrador, para que eu possa credenciar os professores, eu gostaria de aceitar/recusar uma solicitação de credenciamento | gerenciar-solicitacoes-credenciamento.feature | gerenciar-solicitacoes-credenciamento.rb | Gabriel Fontenele
+[#19](https://github.com/EngSwCIC/secretaria_ppgi/issues/19) Como um administrador, para que eu possa credenciar os professores, eu gostaria de definir o prazo de credenciamento dos professores | credenciamento_periodo.feature | credenciamento_periodo_steps.rb | Aécio Fernandes
+[#20](https://github.com/EngSwCIC/secretaria_ppgi/issues/20) Como um administrador, para que eu possa credenciar os professores, eu gostaria de disponibilizar os requisitos necessários para o credenciamento | requisitos_necessarios.feature | requisitos_necessarios_steps.rb | Gabriel Preihs
+[#21](https://github.com/EngSwCIC/secretaria_ppgi/issues/21) Como um professor, para que eu possa me credenciar, eu gostaria de abrir uma solicitação de credenciamento  | abrir_solicitacao_credenciamento.feature | abrir_solicitacao_credenciamento.rb | Lucas Miranda
+[#23](https://github.com/EngSwCIC/secretaria_ppgi/issues/23) Como um administrador, para que eu possa credenciar os professores, eu gostaria de aceitar/recusar uma solicitação de credenciamento | gerenciar-solicitacoes-credenciamento.feature | gerenciar-solicitacoes-credenciamento.rb | Gabriel Fontenele
 
 
 
