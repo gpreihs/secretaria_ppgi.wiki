@@ -17,7 +17,7 @@ Lucas Raphael Ferreira de Miranda | 180046799 | Developer
 
 ## Funcionalidades desenvolvidas
 
-Feature | Steps | Descrição
+Descrição | Feature | Steps | Descrição
 --- | --- | ---
-credenciamento_periodo.feature | credenciamento_periodo_steps.rb | Como um administrador, para que eu possa credenciar os professores, eu gostaria de definir o prazo de credenciamento dos professores
+Como um administrador, para que eu possa credenciar os professores, eu gostaria de definir o prazo de credenciamento dos professores | credenciamento_periodo.feature | credenciamento_periodo_steps.rb
 
