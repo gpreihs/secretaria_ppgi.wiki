@@ -1,5 +1,3 @@
-# Cabeçalho
-
 ## Integrantes Grupo 2
 Nome | Matrícula
 --- | ---
