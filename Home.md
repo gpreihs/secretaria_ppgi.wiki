@@ -1,3 +1,5 @@
+## Nome do projeto: secretaria_ppgi
+
 ## Integrantes Grupo 2
 Nome | Matrícula
 --- | ---
@@ -6,8 +8,6 @@ Gabriel Preihs Benvindo de Oliveira	| 170103595
 Gabriel Rocha Fontenele | 150126760
 Lucas Raphael Ferreira de Miranda | 180046799
 
-
-## Nome do projeto: secretaria_ppgi
 
 ## Escopo: Credenciamento de Professores
 1. Definir o prazo de credenciamento de professores para o PPGI
