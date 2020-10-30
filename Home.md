@@ -10,10 +10,12 @@ Lucas Raphael Ferreira de Miranda | 180046799 | Developer
 
 
 ## Escopo: Credenciamento de Professores
-1. Definir o prazo de credenciamento de professores para o PPGI
-2. Dentro desse prazo fazer a solicitação dos documentos/requisitos necessários para o credenciamento
-3. Credenciar o professor para mestrado/doutorado
-4. Re-credenciar professor previamente credenciado, caso possível
+Descrição | Pontos
+--- | ---
+Definir o prazo de credenciamento de professores para o PPGI | 2
+Dentro desse prazo fazer a solicitação dos documentos/requisitos necessários para o credenciamento | 1
+Credenciar o professor para mestrado/doutorado | 1
+Re-credenciar professor previamente credenciado, caso possível | 1
 
 ## Funcionalidades desenvolvidas
 
