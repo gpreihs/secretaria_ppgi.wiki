@@ -15,7 +15,7 @@ Descrição | Pontos
 Definir o prazo de credenciamento de professores para o PPGI | 2
 Dentro desse prazo fazer a solicitação dos documentos/requisitos necessários para o credenciamento | 1
 Credenciar o professor para mestrado/doutorado | 1
-aceitar/recusar uma solicitação de credenciamento | 1
+Aceitar/recusar uma solicitação de credenciamento | 1
 
 ## Funcionalidades desenvolvidas
 
