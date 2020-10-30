@@ -21,7 +21,7 @@ Descrição | Feature | Steps | Responsável
 --- | --- | --- | ---
 Como um administrador, para que eu possa credenciar os professores, eu gostaria de definir o prazo de credenciamento dos professores | credenciamento_periodo.feature | credenciamento_periodo_steps.rb | Aécio Fernandes
 Como um administrador, para que eu possa credenciar os professores, eu gostaria de disponibilizar os requisitos necessários para o credenciamento | requisitos_necessarios.feature | requisitos_necessarios_steps.rb | Gabriel Preihs
-Como um professor, para que eu possa me credenciar, eu gostaria de abrir uma solicitação de credenciamento | abrir_solicitacao_credenciamento.feature | abrir_solicitacao_credenciamento.rb | Lucas 
+Como um professor, para que eu possa me credenciar, eu gostaria de abrir uma solicitação de credenciamento | abrir_solicitacao_credenciamento.feature | abrir_solicitacao_credenciamento.rb | Lucas Miranda
 Como um administrador, para que eu possa credenciar os professores, eu gostaria de aceitar/recusar uma solicitação de credenciamento | gerenciar-solicitacoes-credenciamento.feature | gerenciar-solicitacoes-credenciamento.rb | Gabriel Fontenele
 
 
