@@ -1,12 +1,12 @@
 ## Nome do projeto: secretaria_ppgi
 
 ## Integrantes Grupo 2
-Nome | Matrícula
+Nome | Matrícula | Função
 --- | ---
-Aécio Fernandes Galiza Magalhães	| 150115121
-Gabriel Preihs Benvindo de Oliveira	| 170103595
-Gabriel Rocha Fontenele | 150126760
-Lucas Raphael Ferreira de Miranda | 180046799
+Aécio Fernandes Galiza Magalhães	| 150115121 | Scrum Master
+Gabriel Preihs Benvindo de Oliveira	| 170103595 | Developer
+Gabriel Rocha Fontenele | 150126760 | Product Owner
+Lucas Raphael Ferreira de Miranda | 180046799 | Developer
 
 
 ## Escopo: Credenciamento de Professores
