@@ -12,10 +12,10 @@ Lucas Raphael Ferreira de Miranda | 180046799 | Developer
 ## Escopo: Credenciamento de Professores
 Descrição | Pontos
 --- | ---
-Definir o prazo de credenciamento de professores para o PPGI | 1
-Dentro desse prazo fazer a solicitação dos documentos/requisitos necessários para o credenciamento | 3
-Credenciar o professor para mestrado/doutorado | 1
+Disponibilizar os documentos/requisitos necessários para o processo de credenciamento | 3
+Abrir uma solicitação de credenciamento enviando os documentos requeridos | 1
 Aceitar/recusar uma solicitação de credenciamento | 2
+Definir o prazo de credenciamento de professores para o PPGI | 1
 
 ## Funcionalidades desenvolvidas
 
@@ -33,4 +33,3 @@ Grupo | Arquivos
 Features | abrir_solicitacao_credenciamento.feature <br />  credenciamento_periodo.feature; <br /> gerenciar_solicitacoes_credenciamento.feature; <br />requisitos_necessarios.feature;<br /> credenciamento_professores_steps.rb;
 Models | accreditation.rb; <br /> application_record.rb; <br />requirement.rb; <br />sei_process.rb <br />user.rb
 Controllers | <br />accreditations_controller.rb; <br />application_controller.rb;<br /> home_controller.rb; <br />requirements_controller.rb;<br /> sei_processes_controller.rb
-
