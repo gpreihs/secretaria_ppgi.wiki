@@ -24,5 +24,5 @@ Funcionalidades | Pontuação
 Entidade | Regras de negócio
 --- | ---
 Requisitos | Apenas administradores podem criar, alterar ou excluir requisitos. <br /> Cada registro de requisitos tem nome único (não deve haver repetição).
-Processos (Solicitações de Credenciamento) | Apenas administradores podem aprovar ou rejeitar processos. <br /> Apenas administradores podem excluir processos. <br /> Processos só poderão ser criados quando um ou mais documentos forem anexados. <br /> Um processo aprovado gera apenas um registro de credenciamento.
+Processos (Solicitações de Credenciamento) | Apenas usuários logados podem criar processos (em espera para avaliação). <br /> Apenas administradores podem editar (aprovar ou rejeitar) processos. <br /> Apenas administradores podem excluir processos. <br /> Processos só poderão ser criados quando um ou mais documentos forem anexados. <br /> Um processo aprovado gera apenas um registro de credenciamento.
 Credenciamentos | Credenciamentos são criados automaticamente após aprovação de um processo. <br /> A data final (prazo) do período de vigência deve ser superior à data inicial.
