@@ -29,16 +29,16 @@ Credenciamentos | Credenciamentos são criados automaticamente após aprovação
 
 
 ## Complexidade Ciclomática
-   Todos os métodos possuem complexidade < 10, conforme é possível analisar na pasta Saikuro.
+   Todos os métodos possuem complexidade < 10, conforme é possível analisar na pasta _Saikuro_.
 
 ## ABC Score
- Encontra-se na pasta ABC_Score, com complexidade por método < 20, conforme especificado.
+ Encontra-se na pasta _ABC_Score_, com complexidade por método < 20, conforme especificado.
 
 ## Cobertura dos testes
- Contido nas pastas spec e coverage, especifica que a cobertura é  > 90% em todas as controllers e models.
+ Contido nas pastas _spec_ e _coverage_, especifica que a cobertura é  > 90% em todas as _controllers_ e _models_.
 
 ## Happy e Sad Path
- Contidos nas pastas spec e features, todos os casos de testes possíveis possuem o Happy quanto o Sad Path.
+ Contidos nas pastas _spec_ e _features_, todos os casos de testes possíveis possuem o _Happy_ quanto o _Sad Path_.
 
 ## Documentação do código
- Documentação localizada na pasta doc, realizada com o RDoc. Os métodos contém suas respectivas descrições, argumentos, valores recebidos e possíveis efeitos colaterais.
+ Documentação localizada na pasta _doc_, realizada com o _RDoc_. Os métodos contém suas respectivas descrições, argumentos, valores recebidos e possíveis efeitos colaterais.
