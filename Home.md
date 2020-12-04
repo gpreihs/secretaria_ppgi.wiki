@@ -21,8 +21,24 @@ Funcionalidades | Pontuação
 ## Modelo do Banco
 ![BD](https://raw.githubusercontent.com/gpreihs/secretaria_ppgi/newdbnew/public/credenciamento_mer8.png)
 
-Entidade | Regras de negócio
+Classe | Regras de negócio implementadas
 --- | ---
 Requisitos | Apenas administradores podem criar, alterar ou excluir requisitos. <br /> Cada registro de requisitos tem nome único (não deve haver repetição).
 Processos (Solicitações de Credenciamento) | Apenas usuários logados podem criar processos (em espera para avaliação). <br /> Apenas administradores podem editar (aprovar ou rejeitar) ou excluir processos. <br /> Processos só poderão ser criados quando um ou mais documentos forem anexados. <br /> Um processo aprovado gera apenas um registro de credenciamento.
 Credenciamentos | Credenciamentos são criados automaticamente após aprovação de um processo. <br /> A data final (prazo) do período de vigência deve ser superior à data inicial.
+
+
+## Complexidade Ciclomática
+   Todos os métodos possuem complexidade < 10, conforme é possível analisar na pasta Saikuro.
+
+## ABC Score
+ Encontra-se na pasta ABC_Score, com complexidade por método < 20, conforme especificado.
+
+## Cobertura dos testes
+ Contido nas pastas spec e coverage, especifica que a cobertura é  > 90% em todas as controllers e models.
+
+## Happy e Sad Path
+ Contidos nas pastas spec e features, todos os casos de testes possíveis possuem o Happy quanto o Sad Path.
+
+## Documentação do código
+ Documentação localizada na pasta doc, realizada com o RDoc. Os métodos contém suas respectivas descrições, argumentos, valores recebidos e possíveis efeitos colaterais.
